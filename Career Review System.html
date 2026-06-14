@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://localhost:4173/index.html -->
+<html lang="zh-CN"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Review System</title>
+    <link rel="stylesheet" href="./Career Review System_files/style.css">
+  </head>
+  <body>
+    <main class="game-shell" aria-label="职业规划审核游戏">
+      <section class="sky-layer" aria-hidden="true">
+        <div class="cloud cloud-a"></div>
+        <div class="cloud cloud-b"></div>
+        <div class="cloud cloud-c"></div>
+        <div class="sun"></div>
+        <div class="float-icon icon-tree">Y</div>
+        <div class="float-icon icon-flask">i</div>
+        <div class="float-icon icon-gavel">T</div>
+        <div class="float-icon icon-chip">#</div>
+        <div class="float-icon icon-cross">+</div>
+      </section>
+
+      <section class="pixel-city" aria-hidden="true">
+        <div class="building court" data-label="法院"></div>
+        <div class="building tower" data-label="监测塔"></div>
+        <div class="building datacenter" data-label="AI"></div>
+        <div class="building lab" data-label="实验楼"></div>
+        <div class="building hospital" data-label="医院"></div>
+        <div class="building techpark" data-label="科技园"></div>
+        <div class="tree-line"></div>
+        <div class="road">
+          <div class="road-mark"></div>
+          <div class="bus"></div>
+          <div class="car"></div>
+        </div>
+        <div class="grass"></div>
+      </section>
+
+      <section class="screen" id="screen">
+        <div class="scanlines"></div>
+        <div class="hud">
+          <span id="sceneTag">职业规划审核中心</span>
+          <span>2036.07.02</span>
+        </div>
+        <div class="view" id="view">
+    <div class="title-view">
+      <div class="title-box">
+        <p class="kicker">2036职业规划审核中心</p>
+        <h1>CAREER REVIEW SYSTEM</h1>
+        <h2>浙江大学职业规划审核系统</h2>
+        <div class="title-icons" aria-hidden="true"><span>⚖ 法院</span><span>🌱 监测塔</span><span>🤖 AI数据中心</span><span>💻 科技园</span><span>🧪 实验楼</span><span>🏥 医院</span></div>
+        <span class="date-chip">2036.07.02</span>
+        <div class="press">PRESS SPACE TO START</div>
+      </div>
+    </div>
+  </div>
+        <div class="dialogue" id="dialogue" aria-live="polite">
+          <div class="dialogue-head">
+            <div class="speaker" id="speaker">SYSTEM</div>
+            <button class="voice-btn show" id="voiceBtn" type="button">▶ 播放系统语音</button>
+          </div>
+          <div class="line" id="line">各位校友您好。
+
+您于2026年提交的《职业生涯规划报告》已到审核期限。
+
+请参加最终审核。</div>
+        </div>
+        <div class="controls">
+          <button id="prevBtn" type="button" aria-label="上一页">◀</button>
+          <button id="nextBtn" type="button">NEXT / SPACE</button>
+          <button id="muteBtn" type="button" aria-label="音效开关">SFX ON</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./Career Review System_files/script.js"></script>
+  
+
+</body></html>
